@@ -78,6 +78,7 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
 .hero .author{font-family:var(--display);color:var(--ink-soft);font-size:16px;margin:0 0 22px}
 .hero .lede{font-size:19px;max-width:32rem;color:var(--ink);margin:0 0 26px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
+.cta-note{margin:.8rem 0 0;font-size:.9rem;opacity:.75}.cta-note a{color:inherit;text-decoration:underline;text-underline-offset:3px}
 .btn{font-family:var(--display);font-weight:700;font-size:16px;text-decoration:none;border-radius:999px;padding:10px 22px;line-height:1.4;cursor:pointer;border:1.5px solid var(--green)}
 .btn.primary{background:var(--green);color:var(--paper)}
 .btn.ghost{background:transparent;color:var(--green)}
@@ -242,7 +243,8 @@ function home(){
       <p class="sub">رسالة إلى شاب يرى العالم من شاشته</p>
       <p class="author">أ.د. رائد بن عبدالله الغامدي</p>
       <p class="lede">الابتعاث لم يعد يحتاج جسدًا ينتقل. العقل يسافر، والفكر يتشكّل، والقلب يتعلّق، وكل ذلك عبر شاشة في يدك. هذا الكتاب يسألك السؤال الذي يغيّر كل شيء: ماذا أستطيع أن أقدّم أنا؟</p>
-      <div class="cta"><a class="btn primary" href="#intro">ابدأ القراءة</a><a class="btn ghost" href="#end">ميثاقي</a></div>
+      <div class="cta"><a class="btn primary" href="#intro">ابدأ القراءة</a><a class="btn ghost" href="#end">ميثاقي</a><a class="btn ghost" href="#guide">دليل النقاش</a></div>
+      <p class="cta-note">للأساتذة والأندية الطلابية: أسئلة نقاش لكل فصل في <a href="#guide">دليل النقاش</a>.</p>
     </div>
     <div class="hero-cover"><img src="${COVER}" alt="غلاف كتاب ماذا ينتظر منك وطنك؟: شاب يجلس ممسكًا بجواله، وظله على الأرض بخريطة المملكة"></div>
   </section>
